@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#258cf4",
+                        "background-light": "#f5f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <title>ReviewHub - Expert Product Insights</title>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+    <div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+        <!-- Navigation Bar -->
+        <header
+            class="sticky top-0 z-50 w-full border-b border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md">
+            <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 lg:px-8">
+                <div class="flex items-center gap-8">
+                    <div class="flex items-center gap-2">
+                        <span class="material-symbols-outlined text-primary text-3xl">reviews</span>
+                        <h2 class="text-xl font-bold tracking-tight">ReviewHub</h2>
+                    </div>
+                    <nav class="hidden lg:flex items-center gap-6">
+                        <a class="text-sm font-medium hover:text-primary transition-colors"
+                            href="../home/code.html">Home</a>
+                        <a class="text-sm font-medium hover:text-primary transition-colors"
+                            href="../loging/code.html">Loging</a>
+                        <a class="text-sm font-medium hover:text-primary transition-colors"
+                            href="../review/code.html">Review</a>
+                        <a class="text-sm font-medium hover:text-primary transition-colors"
+                            href="../checkout/code.html">checkout</a>
+
+                    </nav>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div class="relative hidden sm:block">
+                        <span
+                            class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-xl">search</span>
+                        <input
+                            class="h-10 w-64 rounded-lg border-none bg-slate-100 dark:bg-slate-800 pl-10 text-sm focus:ring-2 focus:ring-primary/50"
+                            placeholder="Search reviews..." type="text" />
+                    </div>
+                    <button
+                        class="flex items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 p-2 text-slate-600 dark:text-slate-300">
+                        <span class="material-symbols-outlined">person</span>
+                    </button>
+                </div>
+            </div>
+        </header>
+        <main class="mx-auto w-full max-w-7xl px-4 py-8 lg:px-8">
+            <!-- Hero Section -->
+            <section class="mb-12 @container">
+                <div
+                    class="relative overflow-hidden rounded-xl bg-slate-900 aspect-[16/9] sm:aspect-[21/9] flex items-center px-8 sm:px-16">
+                    <div class="absolute inset-0 opacity-60 bg-cover bg-center"
+                        data-alt="High tech workspace with laptop and cameras"
+                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDxZdOxt7RTyZ-KIcGev4WycZ-NNtgUWuwhMgL3ydQHkoIpBtEoY91ZSkoA-mpirfoxaIupT3GO-ebNRu7KYW9R4xJOteHXHu33HTRMjKAA-CT1oLw1X69iNS0YhWwA7TI9HX9ovItoBVLRACSMEbCNBu8G2G6DoiKHNvrnBchsDI0OMOheB4R_fmCJ52vJNjBWdxkeGwCAAoUVjY2whAZatpY7-tnFIZTu50gC_bmbMh4P_wfb2o9W54Sa4RrobcUzPfZUwlb37BQ')">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/40 to-transparent"></div>
+                    <div class="relative max-w-2xl z-10">
+                        <span
+                            class="inline-block px-3 py-1 rounded bg-primary text-white text-xs font-bold mb-4 tracking-wider uppercase">Editor's
+                            Pick</span>
+                        <h1 class="text-3xl sm:text-5xl font-black text-white leading-tight mb-4">
+                            The Ultimate 2024 Tech Guide: What's Actually Worth Your Money?
+                        </h1>
+                        <p class="text-slate-300 text-base sm:text-lg mb-8">
+                            We spent 500+ hours testing the latest gadgets. Here are our definitive rankings for the
+                            year.
+                        </p>
+                        <div class="flex gap-4">
+                            <button
+                                class="bg-primary hover:bg-primary/90 text-white font-bold py-3 px-8 rounded-lg transition-colors">
+                                Read the Guide
+                            </button>
+                            <button
+                                class="bg-white/10 hover:bg-white/20 text-white font-bold py-3 px-8 rounded-lg backdrop-blur-sm transition-colors">
+                                View Rankings
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <div class="flex flex-col lg:flex-row gap-12">
+                <!-- Main Content Area -->
+                <div class="flex-1">
+                    <div
+                        class="flex items-center justify-between mb-8 border-b border-slate-200 dark:border-slate-800 pb-4">
+                        <h2 class="text-2xl font-bold">Recent Product Reviews</h2>
+                        <a class="text-primary font-semibold text-sm hover:underline" href="#">View All</a>
+                    </div>
+                    <div class="grid gap-8">
+                        <!-- Review Card 1 -->
+                        <div
+                            class="group flex flex-col sm:flex-row gap-6 bg-white dark:bg-slate-900 p-4 rounded-xl shadow-sm border border-slate-100 dark:border-slate-800 overflow-hidden hover:shadow-md transition-shadow">
+                            <div class="w-full sm:w-64 h-48 rounded-lg overflow-hidden shrink-0">
+                                <img class="h-full w-full object-cover group-hover:scale-105 transition-transform duration-300"
+                                    data-alt="Premium wireless noise cancelling headphones"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwz6XFFREBAl3cRE-HXbl2xiiNfOF9op1BVs-Se0N3CiP4H5kgoHENO4nwEktKaEt3rJOrK-i1EX3-2lMlbYH-oA1hB2R_Gmz9zWzi8ElTBEq-nWf6r31CqQbdk8zM9qTl4DqEBKksA5CYd4Ota_r-zEzkJF9GyEzQEmj4RsXwdLgrc6NF4Yww9Vhdc645Cw9Oe3kqBJMJWw4ysw2ycyEKwq8l9hz-D6qE0O-pNZ2JXVuH45THEJRq5PwltBQHa7EBaMuAndh-dws" />
+                            </div>
+                            <div class="flex flex-col justify-between py-2">
+                                <div>
+                                    <div class="flex items-center gap-2 mb-2">
+                                        <div class="flex text-yellow-400">
+                                            <span class="material-symbols-outlined text-sm">star</span>
+                                            <span class="material-symbols-outlined text-sm">star</span>
+                                            <span class="material-symbols-outlined text-sm">star</span>
+                                            <span class="material-symbols-outlined text-sm">star</span>
+                                            <span class="material-symbols-outlined text-sm">star_half</span>
+                                        </div>
+                                        <span class="text-xs font-bold text-slate-500 uppercase">Audio</span>
+                                    </div>
+                                    <h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">Sony
+                                        WH-1000XM5: Are they still the king of ANC?</h3>
+                                    <p class="text-slate-600 dark:text-slate-400 text-sm line-clamp-2">
+                                        After three months of daily commuting and office use, we dive deep into the
+                                        performance, battery life, and design of Sony's flagship.
+                                    </p>
+                                </div>
+                                <div class="mt-4 flex items-center justify-between">
+                                    <div class="flex items-center gap-3">
+                                        <div
+                                            class="w-8 h-8 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
+                                            <img data-alt="Reviewer profile picture"
+                                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1CW1wmGwnB_vbX5bWFoxqzJZqhBgYHcElzf0IOPa3sIMP33vWR2xu9nd9kPbKYGh7umbLr7yD_FPN9SNIb16u170AIRIIASymYjGTHzhxhJrcGt75k0xYUtZBuaM6u9vCOdp1bpgYscfT1UsFdIEanCF0ohoRStsguNAGaVdSKk4ACMJiA7E_ukLi0x7J-rUpyh1wyG6Ngq_DRNgLu9jnUGOe2kwB1IiPJkmDM1B-OeAzmh3sj0rV0lz8r01cvERDs8KPeiGCFCQ" />
+                                        </div>
+                                        <span class="text-xs font-medium text-slate-500">By David Chen • March 24</span>
+                                    </div>
+                                    <button class="text-primary text-sm font-bold flex items-center gap-1">
+                                        Read More <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Review Card 2 -->
+                        <div
+                            class="group flex flex-col sm:flex-row gap-6 bg-white dark:bg-slate-900 p-4 rounded-xl shadow-sm border border-slate-100 dark:border-slate-800 overflow-hidden hover:shadow-md transition-shadow">
+                            <div class="w-full sm:w-64 h-48 rounded-lg overflow-hidden shrink-0">
+                                <img class="h-full w-full object-cover group-hover:scale-105 transition-transform duration-300"
+                                    data-alt="Latest flagship smartphone on desk"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFAlZRGQLSDjWaS0ZeTqPBWYFJHHkJ4W3kVibUUtIp2V9RTF_nAGyMDpXG1hjawrgZqIiOv8OSEUaRy0lV0lbcCxYFpPQLrSbe9GCEQv4_sFQ8WypNu8bz8ycctsICGrYmUJFfuEdTb-9TZjC56jwksDg7oJw0g2PaNhB-NkEexi7A1dMPzIf-V6U5xXoO74Q2i71ukJj7JFK3XMLuwKDpwph4On-96mR41Rh6Z9suacLC84L4IbZxsgBlSatDckkBTcTeIPguC9A" />
+                            </div>
+                            <div class="flex flex-col justify-between py-2">
+                                <div>
+                                    <div class="flex items-center gap-2 mb-2">
+                                        <div class="flex text-yellow-400">
+                                            <span class="material-symbols-outlined text-sm">star</span>
+                                            <span class="material-symbols-outlined text-sm">star</span>
+                                            <span class="material-symbols-outlined text-sm">star</span>
+                                            <span class="material-symbols-outlined text-sm">star</span>
+                                            <span class="material-symbols-outlined text-sm">star</span>
+                                        </div>
+                                        <span class="text-xs font-bold text-slate-500 uppercase">Mobile</span>
+                                    </div>
+                                    <h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">Pixel
+                                        8 Pro: The AI-First Smartphone Review</h3>
+                                    <p class="text-slate-600 dark:text-slate-400 text-sm line-clamp-2">
+                                        Google's latest promises to revolutionize mobile photography with AI. Is it
+                                        magic or just marketing fluff?
+                                    </p>
+                                </div>
+                                <div class="mt-4 flex items-center justify-between">
+                                    <div class="flex items-center gap-3">
+                                        <div
+                                            class="w-8 h-8 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
+                                            <img data-alt="Reviewer profile picture"
+                                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVTezHeoNpPM6-GZIkZubQRWBTGE7po8q7Vcfj7RsPb5oQQfdsrDbkLgNYGjsyul7KS_wNAPFHLfwuOdghCWfTmyK3ogbJKst_PybOZXvXM6eYuxUjikRBlBJpNi0bVevsBe1t4u6HmH1dMCLIqjW3vO7T31PGoE0_z7NRAyuc7HgVdt0fG3HXIOB_X_6RW3gLZ_HnoOZZQMeDzUZL4oBFzMA4LTBfXgAnMXp1tPXXyQg68SIMgEyABQR973V0pvJMx0jKY4VrUNM" />
+                                        </div>
+                                        <span class="text-xs font-medium text-slate-500">By Sarah Jenkins •March
+                                            22</span>
+                                    </div>
+                                    <button class="text-primary text-sm font-bold flex items-center gap-1">
+                                        Read More <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Review Card 3 -->
+                        <div
+                            class="group flex flex-col sm:flex-row gap-6 bg-white dark:bg-slate-900 p-4 rounded-xl shadow-sm border border-slate-100 dark:border-slate-800 overflow-hidden hover:shadow-md transition-shadow">
+                            <div class="w-full sm:w-64 h-48 rounded-lg overflow-hidden shrink-0">
+                                <img class="h-full w-full object-cover group-hover:scale-105 transition-transform duration-300"
+                                    data-alt="Modern high-end coffee machine"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHdSYnKy2tK-ppW8KZ6_te9UJu2OMKbX8qm-f74WqBJ3A7Fb9LKo_IOMoTegPYl6rf3gLB7Zr6761Hi1pttei95Mm5SY_w93EeYVnTfpDI4q_wMSScBDgH3Y6uX64BElqXZZBeHa-aG3qSowIGTarGPpRHcs_jWxN818X8bLg_Vmrzl91_ooKVatPh9cpYHEh1VdVAjZv-dEt3WNbOajSHvoayBFosXlVfVwqzOUJAjwSWV53o3W6GprJ2dcnBdoNcN6z4kYAXDCQ" />
+                            </div>
+                            <div class="flex flex-col justify-between py-2">
+                                <div>
+                                    <div class="flex items-center gap-2 mb-2">
+                                        <div class="flex text-yellow-400">
+                                            <span class="material-symbols-outlined text-sm">star</span>
+                                            <span class="material-symbols-outlined text-sm">star</span>
+                                            <span class="material-symbols-outlined text-sm">star</span>
+                                            <span class="material-symbols-outlined text-sm">star</span>
+                                            <span class="material-symbols-outlined text-sm">star_outline</span>
+                                        </div>
+                                        <span class="text-xs font-bold text-slate-500 uppercase">Home</span>
+                                    </div>
+                                    <h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">
+                                        Breville Barista Pro: Barista Quality at Home?</h3>
+                                    <p class="text-slate-600 dark:text-slate-400 text-sm line-clamp-2">
+                                        We spent a month pulling shots to see if this all-in-one machine can really
+                                        replace your local coffee shop.
+                                    </p>
+                                </div>
+                                <div class="mt-4 flex items-center justify-between">
+                                    <div class="flex items-center gap-3">
+                                        <div
+                                            class="w-8 h-8 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
+                                            <img data-alt="Reviewer profile picture"
+                                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwQjkjG3bUqZIpzF80oEO-IGQZC3OAVVZksYkirle3LUwI9RD-LGFewmqFWZAkp83QJUYv2C8eqlVeto6alGz5UXFTmL_4JOcUMaR1ggtuNRxR5I1Zos4ij1S4g9drzjvkej6N7XuSyW8G7n7_ZMP4sxuPd80Vo3uCkvWrJOuFfUybVyCTH52hwWH9bDZrspz3saYxzsPYfhkKbWGqd3WKDnrCgiyVUZqRWwcQudHOh3JER8PkmWuo9ri2Slan4Dj-2LWeLZqlb8k" />
+                                        </div>
+                                        <span class="text-xs font-medium text-slate-500">By Marcus Roe • march 18</span>
+                                    </div>
+                                    <button class="text-primary text-sm font-bold flex items-center gap-1">
+                                        Read More <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Newsletter Section -->
+                    <div
+                        class="mt-16 bg-primary/10 rounded-2xl p-8 flex flex-col sm:flex-row items-center justify-between gap-8 border border-primary/20">
+                        <div class="max-w-md">
+                            <h3 class="text-2xl font-bold mb-2">Never miss a deal</h3>
+                            <p class="text-slate-600 dark:text-slate-400">Join 50,000+ subscribers and get our weekly
+                                roundup of the best product reviews and exclusive discounts.</p>
+                        </div>
+                        <div class="flex w-full sm:w-auto gap-2">
+                            <input
+                                class="flex-1 rounded-lg border-slate-200 dark:border-slate-700 dark:bg-slate-800 px-4 py-3 text-sm focus:ring-primary"
+                                placeholder="Email address" type="email" />
+                            <button
+                                class="bg-primary text-white font-bold px-6 py-3 rounded-lg hover:bg-primary/90 transition-colors">Join</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Sidebar -->
+                <aside class="w-full lg:w-80 space-y-12">
+                    <!-- Popular Posts -->
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-2 border-l-4 border-primary pl-4">
+                            <h2 class="text-lg font-bold uppercase tracking-wider">Popular Posts</h2>
+                        </div>
+                        <div class="space-y-6">
+                            <a class="flex gap-4 group" href="#">
+                                <span class="text-3xl font-black text-slate-200 dark:text-slate-800">01</span>
+                                <div>
+                                    <h4
+                                        class="font-bold leading-tight group-hover:text-primary transition-colors line-clamp-2">
+                                        Best Laptops for Creative Professionals in 2026</h4>
+                                    <span class="text-xs text-slate-500 uppercase font-bold">Laptops</span>
+                                </div>
+                            </a>
+                            <a class="flex gap-4 group" href="#">
+                                <span class="text-3xl font-black text-slate-200 dark:text-slate-800">02</span>
+                                <div>
+                                    <h4
+                                        class="font-bold leading-tight group-hover:text-primary transition-colors line-clamp-2">
+                                        Top 10 Smart Home Devices for Total Security</h4>
+                                    <span class="text-xs text-slate-500 uppercase font-bold">Smart Home</span>
+                                </div>
+                            </a>
+                            <a class="flex gap-4 group" href="#">
+                                <span class="text-3xl font-black text-slate-200 dark:text-slate-800">03</span>
+                                <div>
+                                    <h4
+                                        class="font-bold leading-tight group-hover:text-primary transition-colors line-clamp-2">
+                                        The Budget Smartphone Battle: Moto vs. Pixel</h4>
+                                    <span class="text-xs text-slate-500 uppercase font-bold">Mobile</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Categories -->
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-2 border-l-4 border-primary pl-4">
+                            <h2 class="text-lg font-bold uppercase tracking-wider">Categories</h2>
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <a class="px-4 py-2 bg-slate-100 dark:bg-slate-800 hover:bg-primary hover:text-white rounded-lg text-sm font-medium transition-colors flex items-center gap-2"
+                                href="#">
+                                <span class="material-symbols-outlined text-lg">smartphone</span> Mobile
+                            </a>
+                            <a class="px-4 py-2 bg-slate-100 dark:bg-slate-800 hover:bg-primary hover:text-white rounded-lg text-sm font-medium transition-colors flex items-center gap-2"
+                                href="#">
+                                <span class="material-symbols-outlined text-lg">laptop_mac</span> Laptops
+                            </a>
+                            <a class="px-4 py-2 bg-slate-100 dark:bg-slate-800 hover:bg-primary hover:text-white rounded-lg text-sm font-medium transition-colors flex items-center gap-2"
+                                href="#">
+                                <span class="material-symbols-outlined text-lg">headphones</span> Audio
+                            </a>
+                            <a class="px-4 py-2 bg-slate-100 dark:bg-slate-800 hover:bg-primary hover:text-white rounded-lg text-sm font-medium transition-colors flex items-center gap-2"
+                                href="#">
+                                <span class="material-symbols-outlined text-lg">camera</span> Cameras
+                            </a>
+                            <a class="px-4 py-2 bg-slate-100 dark:bg-slate-800 hover:bg-primary hover:text-white rounded-lg text-sm font-medium transition-colors flex items-center gap-2"
+                                href="#">
+                                <span class="material-symbols-outlined text-lg">house</span> Home
+                            </a>
+                            <a class="px-4 py-2 bg-slate-100 dark:bg-slate-800 hover:bg-primary hover:text-white rounded-lg text-sm font-medium transition-colors flex items-center gap-2"
+                                href="#">
+                                <span class="material-symbols-outlined text-lg">sports_esports</span> Gaming
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Ad Space/Promotion -->
+                    <div
+                        class="relative rounded-xl overflow-hidden aspect-square bg-slate-800 flex flex-col justify-end p-6 border border-slate-700">
+                        <img class="absolute inset-0 w-full h-full object-cover opacity-50"
+                            data-alt="Gaming setup promotion"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCsb9KThZNG2EZb4doPPLW_BK3FLimwh7rSoXX-e2ic4c0eE6ZlN6GB4yOvS9HMvwP8r7-AhI7sEkJwghR600NXYwL3jvCPFE8BzivyF_t5MF7k3_kbrTVXhg9cOJzljsI1saLsMyag4y4ld9oP5Hs0nihxlDEMr5Uiqz3CdtCB1fFgHjoYT5A9fqcU1P4OekRfOuV3U2WfAGNn4sKlWqOqH4gXzqBX1o75tCcVMKQ3edAZdEBf48uQHCztf17o5Q3aEoMvLPFNng" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent"></div>
+                        <div class="relative z-10">
+                            <p class="text-white font-black text-xl mb-2">Build Your Dream Setup</p>
+                            <p class="text-slate-300 text-sm mb-4">Get 15% off at our partner store with code REVIEW15
+                            </p>
+                            <button
+                                class="w-full bg-white text-black font-bold py-2 rounded-lg text-sm hover:bg-slate-200 transition-colors">Shop
+                                Now</button>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </main>
+        <!-- Footer -->
+        <footer class="bg-white dark:bg-slate-950 border-t border-slate-200 dark:border-slate-900 mt-20 pt-16 pb-8">
+            <div class="mx-auto max-w-7xl px-4 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-1">
+                    <div class="flex items-center gap-2 mb-6">
+                        <span class="material-symbols-outlined text-primary text-3xl">reviews</span>
+                        <h2 class="text-xl font-bold tracking-tight">ReviewHub</h2>
+                    </div>
+                    <p class="text-slate-500 dark:text-slate-400 text-sm mb-6 leading-relaxed">
+                        Honest, independent product reviews to help you make informed buying decisions. We test
+                        everything so you don't have to.
+                    </p>
+                    <div class="flex gap-4">
+                        <a class="text-slate-400 hover:text-primary transition-colors" href="#"><span
+                                class="material-symbols-outlined">public</span></a>
+                        <a class="text-slate-400 hover:text-primary transition-colors" href="#"><span
+                                class="material-symbols-outlined">share</span></a>
+                        <a class="text-slate-400 hover:text-primary transition-colors" href="#"><span
+                                class="material-symbols-outlined">rss_feed</span></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6 uppercase text-xs tracking-widest text-slate-400">Quick Links</h4>
+                    <ul class="space-y-4 text-sm font-medium">
+                        <li><a class="hover:text-primary" href="#">Best Budget Laptops</a></li>
+                        <li><a class="hover:text-primary" href="#">Gaming Keyboards</a></li>
+                        <li><a class="hover:text-primary" href="#">Wireless Earbuds</a></li>
+                        <li><a class="hover:text-primary" href="#">Home Office Setup</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6 uppercase text-xs tracking-widest text-slate-400">Company</h4>
+                    <ul class="space-y-4 text-sm font-medium">
+                        <li><a class="hover:text-primary" href="#">About Us</a></li>
+                        <li><a class="hover:text-primary" href="#">Ethics Policy</a></li>
+                        <li><a class="hover:text-primary" href="#">Affiliate Disclosure</a></li>
+                        <li><a class="hover:text-primary" href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6 uppercase text-xs tracking-widest text-slate-400">Contact Us</h4>
+                    <ul class="space-y-4 text-sm">
+                        <li class="flex items-start gap-3 text-slate-500">
+                            <span class="material-symbols-outlined text-primary">mail</span>
+                            <span>hello@reviewhub.com</span>
+                        </li>
+                        <li class="flex items-start gap-3 text-slate-500">
+                            <span class="material-symbols-outlined text-primary">location_on</span>
+                            <span>123 Review Street, Tech City, CA 94105</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div
+                class="mx-auto max-w-7xl px-4 lg:px-8 border-t border-slate-100 dark:border-slate-900 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-slate-400 text-xs">© 2026 ReviewHub. All rights reserved. Our reviews are independent,
+                    and we may earn a commission if you buy through our links.</p>
+                <div class="flex gap-6 text-xs font-bold text-slate-400">
+                    <a class="hover:text-slate-600" href="#">TERMS</a>
+                    <a class="hover:text-slate-600" href="#">PRIVACY</a>
+                    <a class="hover:text-slate-600" href="#">COOKIES</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>

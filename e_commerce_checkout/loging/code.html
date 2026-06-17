@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#258cf4",
+                        "background-light": "#f5f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <title>DigitalStore | Login &amp; Signup</title>
+</head>
+
+
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+    <div class="flex min-h-screen">
+        <!-- Left Side: Visual/Branding -->
+        <div class="hidden lg:flex lg:w-1/2 relative bg-primary items-center justify-center p-12 overflow-hidden">
+            <div class="absolute inset-0 opacity-20">
+                <div class="absolute top-0 -left-20 w-96 h-96 bg-white rounded-full mix-blend-overlay filter blur-3xl">
+                </div>
+                <div
+                    class="absolute bottom-0 -right-20 w-96 h-96 bg-slate-900 rounded-full mix-blend-overlay filter blur-3xl">
+                </div>
+            </div>
+            <div class="relative z-10 max-w-lg text-white">
+                <div class="flex items-center gap-3 mb-8">
+                    <div class="size-10 bg-white text-primary rounded-lg flex items-center justify-center">
+                        <span class="material-symbols-outlined text-3xl">inventory_2</span>
+                    </div>
+                    <h1 class="text-3xl font-bold tracking-tight">DigitalStore</h1>
+                </div>
+                <h2 class="text-5xl font-black leading-tight mb-6">The world's best digital assets, delivered instantly.
+                </h2>
+                <p class="text-white/80 text-lg mb-8">Join over 50,000 creators and developers who use DigitalStore to
+                    power their projects with premium assets.</p>
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="bg-white/10 backdrop-blur-md p-4 rounded-xl border border-white/20">
+                        <p class="text-2xl font-bold">12k+</p>
+                        <p class="text-sm text-white/70">Premium Products</p>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-md p-4 rounded-xl border border-white/20">
+                        <p class="text-2xl font-bold">24/7</p>
+                        <p class="text-sm text-white/70">Expert Support</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Abstract background image decoration -->
+            <div
+                class="absolute bottom-10 left-10 right-10 h-64 bg-slate-800/20 rounded-2xl border border-white/10 backdrop-blur-sm overflow-hidden">
+                <img alt="Abstract blue and purple 3D waves"
+                    class="w-full h-full object-cover opacity-50 mix-blend-luminosity"
+                    data-alt="Abstract blue and purple 3D waves background"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXWOkkomGIMI2fA8ke4MBiwArsLWFN1l3x4XtP5G2XDE2Aw0poCNZTNYPS6_D_NeEZvXEu1f_khl7eTJjB0him7EmCZX03wQjs7MDjIlRe3JRhYD_VNWQCInPqpKctOLp3HF9aUEdGXy5_GU073DkVNRKy3dp-yG_51dL42LhHE1leVSiETK3mn9SJ9Q7sep-X6eI33RQ5NUxM0phg2xXnF-8lnVaNjUfXGYiEzOT2gaROsJzGtTz2vnF7nP6uRYTHqUusNP02nrs" />
+            </div>
+        </div>
+        <!-- Right Side: Form Content -->
+        <div class="w-full lg:w-1/2 flex flex-col items-center justify-center p-6 sm:p-12 md:p-20">
+            <div class="w-full max-w-[440px]">
+                <header class="mb-10 text-center lg:text-left">
+                    <div class="flex items-center justify-center lg:justify-start gap-2 mb-6 lg:hidden">
+                        <span class="material-symbols-outlined text-primary text-3xl">inventory_2</span>
+                        <span class="text-xl font-bold">DigitalStore</span>
+                    </div>
+                    <h2 class="text-3xl font-black text-slate-900 dark:text-slate-100 mb-2">Welcome Back</h2>
+                    <p class="text-slate-500 dark:text-slate-400">Please enter your details to access your products.</p>
+                </header>
+                <!-- Social Logins -->
+                <div class="flex flex-col gap-3 mb-8">
+                    <button
+                        class="flex items-center justify-center gap-3 w-full h-12 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors font-medium">
+                        <img alt="Google" class="w-5 h-5" data-alt="Google logo icon"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBrRbd06ma5VS-BX37J2ERcOFjJnen-8N3TFvmjAF4rN9vDdl7dnMwYTyI2x7zMLMvdxAEkq58fHg281ZAIT4GXD4Fbl9iMWUXqYZ4zMpBjhs1M3lplDIJohuyptTJzf4wdwvqOFZ3pOygU8TaNc4yPCFm6rDtf0pNAh2qTh4oB0MfRSZBbE4MF34UAmkPIwIfx3BvKb-2G9IDKXO0Wd5iBl-dn6EJtSHQC3MNdHM0V2KKQc3mQfK6TKdvxDgYaasn1E10jNh4zWM" />
+                        <span>Continue with Google</span>
+                    </button>
+                    <button
+                        class="flex items-center justify-center gap-3 w-full h-12 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors font-medium">
+                        <span class="material-symbols-outlined text-xl">brand_awareness</span>
+                        <span>Continue with GitHub</span>
+                    </button>
+                </div>
+                <div class="relative mb-8">
+                    <div class="absolute inset-0 flex items-center">
+                        <div class="w-full border-t border-slate-200 dark:border-slate-800"></div>
+                    </div>
+                    <div class="relative flex justify-center text-sm">
+                        <span class="px-4 bg-background-light dark:bg-background-dark text-slate-500">Or continue with
+                            email</span>
+                    </div>
+                </div>
+                <!-- Form -->
+                <form class="space-y-5">
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2" for="email">
+                            Email Address
+                        </label>
+                        <input
+                            class="w-full h-12 px-4 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 focus:ring-2 focus:ring-primary focus:border-transparent transition-all outline-none"
+                            id="email" placeholder="name@example.com" type="email" />
+                    </div>
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <label class="text-sm font-semibold text-slate-700 dark:text-slate-300" for="password">
+                                Password
+                            </label>
+                            <a class="text-xs font-bold text-primary hover:underline" href="#">Forgot password?</a>
+                        </div>
+                        <div class="relative">
+                            <input
+                                class="w-full h-12 pl-4 pr-12 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 focus:ring-2 focus:ring-primary focus:border-transparent transition-all outline-none"
+                                id="password" placeholder="••••••••" type="password" />
+                            <button
+                                class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200"
+                                type="button">
+                                <span class="material-symbols-outlined">visibility</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="flex items-center">
+                        <input class="w-4 h-4 text-primary border-slate-300 rounded focus:ring-primary" id="remember-me"
+                            type="checkbox" />
+                        <label class="ml-2 block text-sm text-slate-600 dark:text-slate-400" for="remember-me">
+                            Keep me logged in
+                        </label>
+                    </div>
+                    <button
+                        class="w-full h-12 bg-primary hover:bg-primary/90 text-white font-bold rounded-lg shadow-lg shadow-primary/20 transition-all flex items-center justify-center"
+                        type="submit">
+                        Sign In
+                    </button>
+                </form>
+                <p class="mt-8 text-center text-sm text-slate-600 dark:text-slate-400">
+                    Don't have an account?
+                    <a class="font-bold text-primary hover:underline" href="#">Create an account</a>
+                </p>
+                <footer
+                    class="mt-12 pt-8 border-t border-slate-100 dark:border-slate-800 flex flex-wrap justify-center gap-6 text-xs text-slate-400 font-medium">
+                    <a class="hover:text-primary" href="../home/code.html">Home</a>
+                    <a class="hover:text-primary" href="../loging/code.html">Loging</a>
+                    <a class="hover:text-primary" href="../review/code.html">review</a>
+                    <a class="hover:text-primary" href="../checkout/code.html">checkout</a>
+                </footer>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
